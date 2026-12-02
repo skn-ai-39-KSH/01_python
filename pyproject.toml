@@ -3,7 +3,14 @@ name = "python-practice"
 version = "0.1.0"
 requires-python = ">=3.13.17"
 dependencies = [
+    "colorama>=0.4.6",
+    "emoji>=2.16.0",
+    "humanize>=4.17.0",
     "pandas>=3.1.1",
+    "pyfiglet>=1.0.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "tabulate>=0.10.0",
 ]
 
 [dependency-groups]
